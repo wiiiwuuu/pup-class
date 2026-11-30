@@ -1,0 +1,118 @@
+{
+ "users": [
+  {
+   "id": "720a9cd6fee7",
+   "name": "Denmar Bautista",
+   "email": "bautistadenmar23@gmail.com",
+   "salt": "e3c574072249",
+   "hash": "e7b67c2bb08cae5ab5e9f23768dfa24e947169873baeb96aa5a9d2405aef8de7"
+  },
+  {
+   "id": "554cb47cc050",
+   "name": "Instructor 1",
+   "email": "instructor1@gmail.com",
+   "salt": "bc737a189aa9",
+   "hash": "59ad359eac9eb87a2b30fc2826f85afaa6430fb90cfc3d7bbde3ef4861101b5a"
+  },
+  {
+   "id": "c8f96026258e",
+   "name": "Denmar Bautista",
+   "email": "denmar@gmail.com",
+   "salt": "aa9bc5734b23",
+   "hash": "4deaab30f3a68b06e0d00df33f60d4f49ca1cd55c55c1bc2601d674866c0b751"
+  }
+ ],
+ "sessions": {
+  "2e9a3b697ccb7de07761613bfbefee462cffcc517d0b9770": "720a9cd6fee7",
+  "ec04866bf464909fc87a8285f9f6d7a7f8da24f8f7e9ed1a": "720a9cd6fee7",
+  "f52a99a659619bbc1a75a891a56d08e9ecce281e9acbf020": "554cb47cc050",
+  "2268ac9f8e8a72df3285a717dcc93718abfd6e3ea952ed12": "c8f96026258e"
+ },
+ "classes": [
+  {
+   "id": "924a6d5152be",
+   "name": "Systems Integration & Architecture 1",
+   "section": "BSIT 3-3",
+   "subject": "",
+   "code": "67B639",
+   "ownerId": "720a9cd6fee7"
+  },
+  {
+   "id": "c84f199c4a50",
+   "name": "Systems Integration & Architecture 1",
+   "section": "BSIT 3-3",
+   "subject": "",
+   "code": "54818C",
+   "ownerId": "554cb47cc050"
+  }
+ ],
+ "members": [
+  {
+   "classId": "924a6d5152be",
+   "userId": "720a9cd6fee7",
+   "role": "teacher"
+  },
+  {
+   "classId": "c84f199c4a50",
+   "userId": "554cb47cc050",
+   "role": "teacher"
+  },
+  {
+   "classId": "c84f199c4a50",
+   "userId": "c8f96026258e",
+   "role": "student"
+  }
+ ],
+ "posts": [
+  {
+   "id": "7160ab8d9360",
+   "classId": "924a6d5152be",
+   "author": "Denmar Bautista",
+   "authorId": "720a9cd6fee7",
+   "text": "Posted new material: Middleware and  Message-Based Integration",
+   "at": 1795920655595,
+   "comments": []
+  },
+  {
+   "id": "433ecfaec4af",
+   "classId": "c84f199c4a50",
+   "author": "Instructor 1",
+   "authorId": "554cb47cc050",
+   "text": "Group 8 PPT Slides: https://canva.link/gyuo04zjmwz34q6 ",
+   "at": 1795920818653,
+   "comments": []
+  },
+  {
+   "id": "efe46677427b",
+   "classId": "c84f199c4a50",
+   "author": "Instructor 1",
+   "authorId": "554cb47cc050",
+   "text": "Posted new assignment: Middleware and  Message-Based Integration Quiz",
+   "at": 1795920909832,
+   "comments": []
+  }
+ ],
+ "work": [
+  {
+   "id": "ddf1b6811869",
+   "classId": "924a6d5152be",
+   "title": "Middleware and  Message-Based Integration",
+   "description": "",
+   "type": "material",
+   "due": "2026-11-29",
+   "points": 100,
+   "at": 1795920655595
+  },
+  {
+   "id": "aadfcdbe51e0",
+   "classId": "c84f199c4a50",
+   "title": "Middleware and  Message-Based Integration Quiz",
+   "description": "Link: https://forms.gle/yJSzFuFq8AxTunKN8",
+   "type": "assignment",
+   "due": "2026-12-01",
+   "points": 10,
+   "at": 1795920909832
+  }
+ ],
+ "subs": []
+}
